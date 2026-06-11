@@ -23,6 +23,6 @@ Analytically driven Data Analyst with a strong background in Econometrics and St
 * **Tools Used:** SPSS, Microsoft Excel
 * **Core Execution:** Evaluated transaction and operational bottlenecks across a randomized sample of 120 poultry farmers using **Chi-square independence tests** and **descriptive regression models**. Proven significant revenue correlation to digital payment failure rates.
 
-### 2. [FIFA 15–22 Player Data Analysis & Valuation Strategy](LINK_TO_PROJECT_REPOSITORY)
+### 2. [FIFA 15–22 Player Data Analysis & Valuation Strategy](https://github.com/Mekahkingsley/FIFA-Player-Analysis)
 * **Tools Used:** SQL, Microsoft Excel, Power BI (Dashboard in Progress)
 * **Core Execution:** Sourced and cleaned a multi-year historical Kaggle dataset. Conducted wage-to-rating ratio analysis using complex relational queries to isolate undervalued talent for sports recruitment strategies.
